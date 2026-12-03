@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IDEALasta — I'm Dominant, Extraordinary, Always Legend</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icon-192.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <img src="assets/logo.svg" alt="IDEALasta Logo" />
+    </div>
+    <div class="controls">
+      <button id="btn-lang" class="btn" type="button">English</button>
+      <button id="btn-theme" class="btn" type="button">الوضع النهاري</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="tagline">I'm Dominant, Extraordinary, Always Legend</div>
+      <h1 id="hero-title">نظام IDEALasta المتكامل للملابس (GitHub Pages + Firebase)</h1>
+      <p id="hero-sub">البداية من الصفر على GitHub: البنية الجاهزة للهوية البصرية، الثيم المزدوج، والتعريب الفوري قبل إضافة تطبيق الزبائن ولوحة الإدارة.</p>
+      <span id="status-badge" class="status-badge">الخطوة 1 جاهزة للرفع على GitHub</span>
+    </section>
+
+    <section class="grid-cards">
+      <article class="card">
+        <h3 id="s1-title">1. الاستضافة على GitHub Pages</h3>
+        <p id="s1-desc">رفع محتوى المجلد مباشرة إلى مستودع GitHub وتفعيل GitHub Pages من فرع main.</p>
+      </article>
+      <article class="card">
+        <h3 id="s2-title">2. ربط Firebase الموحّد</h3>
+        <p id="s2-desc">إضافة مفاتيح مشروعك في js/firebase-config.js لتفعيل المصادقة، Firestore، وStorage.</p>
+      </article>
+      <article class="card">
+        <h3 id="s3-title">3. الخطوات التالية الكاملة</h3>
+        <ul id="s3-list"></ul>
+      </article>
+    </section>
+  </main>
+
+  <script type="module" src="js/ui.js"></script>
+</body>
+</html>
